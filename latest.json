@@ -1,13 +1,16 @@
 {
-  "versionCode": 14,
-  "versionName": "0.5.2",
-  "apkUrl": "https://github.com/costacoder/velo-releases/releases/download/v0.5.2/Velo-v0.5.2-otimizado.apk",
-  "apkFileName": "Velo-v0.5.2-otimizado.apk",
-  "sizeBytes": 2533811,
+  "versionCode": 15,
+  "versionName": "0.6.0",
+  "apkUrl": "https://github.com/costacoder/velo-releases/releases/download/v0.6.0/Velo-v0.6.0-otimizado.apk",
+  "apkFileName": "Velo-v0.6.0-otimizado.apk",
+  "sizeBytes": 2566691,
   "publishedAt": "2026-12-29",
   "notes": [
-    "Atualizador integrado sob demanda na aba Sistema (0 pts, zero bateria em segundo plano)",
-    "A partir desta versão você atualiza o Velo com 1 toque sem precisar abrir o Google Drive",
-    "Validação segura via HTTPS direto de costacoder/velo-releases"
+    "Lembretes fortes: fixar na notificação/bloqueio, alerta com hora marcada (+15m/+30m/+1h/+3h ou exata) e destaque visual na Home",
+    "Atalho da Câmera (Foto ao tocar / Vídeo ao segurar) com opção ao lado do mic ou na alça lateral",
+    "Tocar no Relógio ou Data abre menu rápido: Alarmes, Timer e Agenda",
+    "Comandos de voz completos (Timer, Alarme, Câmera, Vídeo, Agenda, Alarmes) + nova aba Voz nas Configurações",
+    "Arrastar até Recém instalados (…) não abre mais o menu rápido ○ por acidente",
+    "Navegação vertical na letra isolada (descer = próxima, subir = anterior) e busca limpa com separadores A–Z"
   ]
 }
