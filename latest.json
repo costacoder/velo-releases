@@ -1,16 +1,16 @@
 {
-  "versionCode": 15,
-  "versionName": "0.6.0",
-  "apkUrl": "https://github.com/costacoder/velo-releases/releases/download/v0.6.0/Velo-v0.6.0-otimizado.apk",
-  "apkFileName": "Velo-v0.6.0-otimizado.apk",
-  "sizeBytes": 2566691,
+  "versionCode": 16,
+  "versionName": "0.7.0",
+  "apkUrl": "https://github.com/costacoder/velo-releases/releases/download/v0.7.0/Velo-v0.7.0-otimizado.apk",
+  "apkFileName": "Velo-v0.7.0-otimizado.apk",
+  "sizeBytes": 2624383,
   "publishedAt": "2026-12-29",
   "notes": [
-    "Lembretes fortes: fixar na notificação/bloqueio, alerta com hora marcada (+15m/+30m/+1h/+3h ou exata) e destaque visual na Home",
-    "Atalho da Câmera (Foto ao tocar / Vídeo ao segurar) com opção ao lado do mic ou na alça lateral",
-    "Tocar no Relógio ou Data abre menu rápido: Alarmes, Timer e Agenda",
-    "Comandos de voz completos (Timer, Alarme, Câmera, Vídeo, Agenda, Alarmes) + nova aba Voz nas Configurações",
-    "Arrastar até Recém instalados (…) não abre mais o menu rápido ○ por acidente",
-    "Navegação vertical na letra isolada (descer = próxima, subir = anterior) e busca limpa com separadores A–Z"
+    "Atalho da borda direita personalizável: Calculadora %, Lembretes, Busca, Câmera, Agenda, Alarmes/Timer, Notificações ou Desativado",
+    "Aba Pastas renomeada para Atalhos",
+    "12 estilos de Wallpaper procedurais × 19 temas (228 combinações) + botão Buscar wallpapers HD online",
+    "Demonstrador ao vivo 100% atualizado (atalho lateral, câmera, bordas em pastas, formas do marcador A–Z, lembretes fortes e scrim ao vivo)",
+    "Onboarding de 1ª abertura em 3 telas rápidas (mais botão Rever boas-vindas na aba Sistema)",
+    "Suporte a 4 idiomas (Inglês, Português BR, Espanhol e Francês) + comandos de voz em Inglês e Português"
   ]
 }
