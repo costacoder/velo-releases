@@ -1,0 +1,13 @@
+{
+  "versionCode": 14,
+  "versionName": "0.5.2",
+  "apkUrl": "https://github.com/costacoder/velo-releases/releases/download/v0.5.2/Velo-v0.5.2-otimizado.apk",
+  "apkFileName": "Velo-v0.5.2-otimizado.apk",
+  "sizeBytes": 2533811,
+  "publishedAt": "2026-12-29",
+  "notes": [
+    "Atualizador integrado sob demanda na aba Sistema (0 pts, zero bateria em segundo plano)",
+    "A partir desta versão você atualiza o Velo com 1 toque sem precisar abrir o Google Drive",
+    "Validação segura via HTTPS direto de costacoder/velo-releases"
+  ]
+}
