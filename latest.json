@@ -1,14 +1,17 @@
 {
-  "versionCode": 19,
-  "versionName": "0.7.3",
-  "apkUrl": "https://github.com/costacoder/velo-releases/releases/download/v0.7.3/Velo-v0.7.3-otimizado.apk",
-  "apkFileName": "Velo-v0.7.3-otimizado.apk",
-  "sizeBytes": 2629311,
-  "sha256": "f15f757e7d3623075ef5377223abe2851b4f32d200e3de3de006ae6763dcf9c1",
+  "versionCode": 20,
+  "versionName": "0.8.0",
+  "apkUrl": "https://github.com/costacoder/velo-releases/releases/download/v0.8.0/Velo-v0.8.0-otimizado.apk",
+  "apkFileName": "Velo-v0.8.0-otimizado.apk",
+  "sizeBytes": 2645695,
+  "sha256": "10303a8bb63ee789e41f167179e8860f132478a9c72f0cacc48c4040bab21b37",
   "publishedAt": "2026-12-29",
   "notes": [
-    "Correção: caixinha de lembretes e chips de navegação corrigidos em todos os 5 temas claros (One Light, Sakura Mist, Lavanda Cloud, Menta Doce e Pêssego & Areia)",
-    "Diálogos e ícones da barra de status agora respeitam exatamente a paleta de cada tema claro",
-    "Novo teste automático de luminância/contraste cobrindo os 19 temas nos modos claro, escuro e sistema"
+    "Novo visual Bento Editorial nas Configurações (0 pts na Home, nenhuma opção removida)",
+    "Barra flutuante de navegação no rodapé com ícones e rótulos ao alcance do polegar",
+    "Marcador de Peso circular compacto (anel animado) + pílula PiP para mostrar/ocultar a prévia ao vivo",
+    "Presets rápidos de 1 toque (Everforest Zen, Sakura Doce, Tokyo Night, Lavanda Ed., AMOLED Foco)",
+    "Grade Bento 2×2 com resumo clicável de Tema, Wallpaper, Atalho lateral e Voz (4 idiomas)",
+    "Backup da versão anterior (v0.7.3) preservado no Google Drive e nas Releases do GitHub"
   ]
 }
