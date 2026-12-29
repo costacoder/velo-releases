@@ -1,17 +1,15 @@
 {
-  "versionCode": 17,
-  "versionName": "0.7.1",
-  "apkUrl": "https://github.com/costacoder/velo-releases/releases/download/v0.7.1/Velo-v0.7.1-otimizado.apk",
-  "apkFileName": "Velo-v0.7.1-otimizado.apk",
+  "versionCode": 18,
+  "versionName": "0.7.2",
+  "apkUrl": "https://github.com/costacoder/velo-releases/releases/download/v0.7.2/Velo-v0.7.2-otimizado.apk",
+  "apkFileName": "Velo-v0.7.2-otimizado.apk",
   "sizeBytes": 2629311,
-  "sha256": "888aa4924e68e978a7c06a40cdad98ac835e2851912096d471e0d57cd07e2e10",
+  "sha256": "2b6fba8d36a450f77d2b86de791f2c6da4a9ca502912d13ff2cbf8859a6d113d",
   "publishedAt": "2026-12-29",
   "notes": [
-    "Comandos de voz em todos os 4 idiomas do app: Português (BR), Inglês, Espanhol e Francês",
-    "Microfone Segurar para Falar agora acompanha automaticamente o idioma do aparelho",
-    "Cálculos e porcentagens falados nos 4 idiomas (ex.: 15% de 200 em PT, EN, ES e FR)",
-    "Mensagens de erro do microfone traduzidas nos 4 idiomas",
-    "Correção de limite de palavra no reconhecimento de timer em francês (un minuteur)",
-    "Guia de migração para outro PC (HANDOFF_OUTRO_PC.md) no repo privado e no Google Drive"
+    "Correção: os 12 estilos de wallpaper agora aparecem diretamente na tela inicial sem brilho fixo nem Scrim lavando as cores",
+    "Nova chave \"Aplicar estilo do Velo na tela inicial\" (0 pts) — desligue para exibir fotos da galeria com o Scrim",
+    "Correção de sincronização: salvar um estilo atualiza a Home (ou redesenha o Fundo Inteligente ao retornar das Configurações)",
+    "Traços e contraste calibrados para ficarem nítidos nas miniaturas e em tela cheia (1080p)"
   ]
 }
