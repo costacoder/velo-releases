@@ -1,15 +1,14 @@
 {
-  "versionCode": 18,
-  "versionName": "0.7.2",
-  "apkUrl": "https://github.com/costacoder/velo-releases/releases/download/v0.7.2/Velo-v0.7.2-otimizado.apk",
-  "apkFileName": "Velo-v0.7.2-otimizado.apk",
+  "versionCode": 19,
+  "versionName": "0.7.3",
+  "apkUrl": "https://github.com/costacoder/velo-releases/releases/download/v0.7.3/Velo-v0.7.3-otimizado.apk",
+  "apkFileName": "Velo-v0.7.3-otimizado.apk",
   "sizeBytes": 2629311,
-  "sha256": "2b6fba8d36a450f77d2b86de791f2c6da4a9ca502912d13ff2cbf8859a6d113d",
+  "sha256": "f15f757e7d3623075ef5377223abe2851b4f32d200e3de3de006ae6763dcf9c1",
   "publishedAt": "2026-12-29",
   "notes": [
-    "Correção: os 12 estilos de wallpaper agora aparecem diretamente na tela inicial sem brilho fixo nem Scrim lavando as cores",
-    "Nova chave \"Aplicar estilo do Velo na tela inicial\" (0 pts) — desligue para exibir fotos da galeria com o Scrim",
-    "Correção de sincronização: salvar um estilo atualiza a Home (ou redesenha o Fundo Inteligente ao retornar das Configurações)",
-    "Traços e contraste calibrados para ficarem nítidos nas miniaturas e em tela cheia (1080p)"
+    "Correção: caixinha de lembretes e chips de navegação corrigidos em todos os 5 temas claros (One Light, Sakura Mist, Lavanda Cloud, Menta Doce e Pêssego & Areia)",
+    "Diálogos e ícones da barra de status agora respeitam exatamente a paleta de cada tema claro",
+    "Novo teste automático de luminância/contraste cobrindo os 19 temas nos modos claro, escuro e sistema"
   ]
 }
